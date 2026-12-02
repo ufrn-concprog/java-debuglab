@@ -2,13 +2,11 @@
 
 [![Java](https://img.shields.io/badge/Java-21%2B-orange?logo=java)](https://www.oracle.com/java/technologies/javase-downloads.html)
 
-A pedagogical lab showing that concurrent bugs are hard to debug with the usual tools: they are
-intermittent, they hide when you attach a debugger or add logging, and their symptom appears far
-from their cause. It reproduces two families of failures and demonstrates the techniques used to
-tame them: repeated execution, scheduling perturbation, low-overhead event recording,
-record/replay of a failing schedule, and repeated thread dumps.
+A pedagogical lab showing that concurrent bugs are hard to debug with the usual tools: they are intermittent, they hide when you attach a debugger or add logging, and their symptom appears far from their cause. It reproduces two families of failures and demonstrates the techniques used to tame them: repeated execution, scheduling perturbation, low-overhead event recording, record/replay of a failing schedule, and repeated thread dumps.
 
-The code accompanies the deck slides 3–6 on debugging concurrent failures.
+This project is part of the **Concurrent Programming** module at the [Federal University of Rio Grande do Norte (UFRN)](https://www.ufrn.br), Natal, Brazil.
+
+> **Declaration on the use of generative Artificial Intelligence.** The instructor has designed and implemented this repository with the assistance of a generative Artificial Intelligence tool (specifically, GitHub Copilot powered by the Claude Sonnet 5.5 model), under his direction, review, and validation. The instructor remains fully responsible for the resulting artifacts and their content, which were subjected to review and testing. Nonetheless, errors or potential inconsistencies may still exist.
 
 ## 📚 Description
 
