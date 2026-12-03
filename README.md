@@ -40,10 +40,10 @@ A single thread dump rarely explains a program hang. [`HangClassifier`](hang/Han
 
 | Scenario | Mechanism | Signature in the dumps |
 | :------- | :-------- | :--------------------- |
-| `deadlock` | Two workers take locks *A* and *B* in opposite order | No jobs, threads `BLOCKED` on the same stacks every dump, idle CPU |
-| `livelock` | Workers retry an always-failing call with no back-off | No jobs, threads `RUNNABLE`, high CPU usage |
-| `starvation` | Three workers on an unfair policy (LIFO) | Some jobs proceed, but at least one worker never does |
-| `slow` | Each job lasts 4 × (90 ms sleep + 10 ms busy) = 400 ms | Every worker progresses, but below half the healthy 50 jobs/second (low throughput) |
+| Deadlock | Two workers take locks *A* and *B* in opposite order | No jobs, threads blocked on the same stacks every dump, idle CPU |
+| Livelock | Workers retry an always-failing call with no back-off | No jobs, threads in a runnable state, high CPU usage |
+| Starvation | Three workers on an unfair policy (LIFO) | Some jobs proceed, but at least one worker never does |
+| Slowness | Each job lasts 4 × (90 ms sleep + 10 ms busy) = 400 ms | Every worker progresses, but below half the healthy 50 jobs/second (low throughput) |
 
 ## 📂 Repository Structure
 
@@ -85,10 +85,10 @@ java-debuglab/
 
   | Verdict | Condition |
   | :------ | :-------- |
-  | `DEADLOCK` | No jobs, `BLOCKED` state, total CPU < 100 ms, identical stack in every dump |
-  | `LIVELOCK` | No jobs, `RUNNABLE` state, total CPU > 500 ms (CPU busy) |
-  | `STARVATION` | One thread works, others do not and stay in a `WAITING` state |
-  | `SLOWNESS` | All threads progress, but slowly: rate per thread < 50 % of the healthy 50 jobs/second |
+  | Deadlock | No jobs, blocked state, total CPU < 100 ms, identical stack in every dump |
+  | Livelock | No jobs, runnable state, total CPU > 500 ms (CPU busy) |
+  | Starvation | One thread works, others do not and stay in a waiting state |
+  | Slowness | All threads progress, but slowly: rate per thread < 50 % of the healthy 50 jobs/second |
   | *nothing abnormal* | Otherwise |
 
 ## 🚀 Getting Started
