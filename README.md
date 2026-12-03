@@ -8,7 +8,7 @@ This repository features a pedagogical lab showing that concurrent bugs are hard
 
 This project is part of the **Concurrent Programming** module at the [Federal University of Rio Grande do Norte (UFRN)](https://www.ufrn.br), Natal, Brazil.
 
-> **Declaration on the use of generative Artificial Intelligence.** The instructor has designed and implemented this repository with the assistance of a generative Artificial Intelligence tool (specifically, GitHub Copilot powered by the Claude Sonnet 5.5 model), under his direction, review, and validation. The instructor remains fully responsible for the resulting artifacts and their content, and reviewed and tested them. Nonetheless, errors or potential inconsistencies may still exist.
+> **Declaration on the use of generative Artificial Intelligence.** The instructor has designed and implemented this repository with the assistance of a generative Artificial Intelligence tool (specifically, GitHub Copilot powered by the Claude Sonnet 5.5 model), under his direction, review, and validation. The instructor remains fully responsible for the resulting artifacts and their content, and has reviewed and tested them. Nonetheless, errors or potential inconsistencies may still exist.
 
 ## 📚 Description
 
