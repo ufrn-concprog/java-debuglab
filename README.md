@@ -12,7 +12,7 @@ This project is part of the **Concurrent Programming** module at the [Federal Un
 
 The lab has two independent parts, selected by the first CLI argument.
 
-### Part I: A Check-then-Act Race Condition (`race`)
+### A Check-then-Act Race Condition (`race`)
 
 [`StockLab`](race/StockLab.java) is a stock reservation component with an initial stock of ten units. Two threads, `reserve-1` and `reserve-2`, each try to reserve six units. Every reservation does:
 
@@ -34,7 +34,7 @@ The lab shows how to collect evidence and diagnose the problem:
 
 The `fixed` variant of the lab wraps the check-and-act in one `synchronized` block, making it atomic. In this case, the failure rate drops to zero.
 
-### Part II: What Repeated Thread Dumps Show (`hang`)
+### What Repeated Thread Dumps Show (`hang`)
 
 A single thread dump rarely explains a program hang. [`HangClassifier`](hang/HangClassifier.java) takes four dumps 500 ms apart for a set of worker threads and classifies the behavior from thread states, stacks, CPU time, and jobs completed:
 
@@ -104,7 +104,7 @@ java-debuglab/
 java DebugLab <part> <command> [arguments]
 ```
 
-For Part I (`race`):
+For `race`:
 
 | Command | Description |
 | :------ | :---------- |
@@ -115,7 +115,7 @@ For Part I (`race`):
 
 `<variant>` is one of `plain`, `perturb`, `pause`, `synclog`, or `fixed`.
 
-For Part II (`hang`): `<hang> <scenario>`, where `<scenario>` is one of `deadlock`, `livelock`, `starvation`, or `slow`.
+For `hang`: `<hang> <scenario>`, where `<scenario>` is one of `deadlock`, `livelock`, `starvation`, or `slow`.
 
 **Examples of Arguments**
 
@@ -155,7 +155,7 @@ For Part II (`hang`): `<hang> <scenario>`, where `<scenario>` is one of `deadloc
    java DebugLab race replay schedule.txt
    ```
 
-   The first command runs until a run fails and saves the schedule to `schedule.txt`, then replays it ten times.
+   The first command runs until a run fails, saves the schedule to `schedule.txt`, and then replays it ten times.
 
    ⚠️ Note: Record and replay do not work with the fixed mode.
 
