@@ -27,7 +27,10 @@ public final class EventLog {
         ring[slot] = new Event(System.nanoTime(), Thread.currentThread().getName(), what, detail);
     }
 
-    /** Return surviving events in chronological order */
+    /**
+     * Return surviving events in chronological order
+     * @return surviving events in chronological order
+     */
     public static List<Event> events() {
         return Arrays.stream(ring)
                 .filter(Objects::nonNull)
